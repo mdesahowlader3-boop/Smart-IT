@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Smart IT | Tech Tutorials</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#0f172a;
+color:white;
+}
+
+header{
+background:#020617;
+padding:20px;
+text-align:center;
+}
+
+header h1{
+color:#38bdf8;
+}
+
+nav{
+background:#1e293b;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-size:16px;
+}
+
+.hero{
+text-align:center;
+padding:40px;
+background:linear-gradient(90deg,#06b6d4,#6366f1);
+}
+
+.section{
+padding:30px;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+margin:10px;
+border-radius:10px;
+}
+
+footer{
+background:#020617;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+button{
+background:#38bdf8;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>SMART IT</h1>
+<p>Tech Tutorials & Digital Services</p>
+<p>Owner: MD Tahamid Kisa</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Tech Tutorial</a>
+<a href="#">Services</a>
+<a href="#">News</a>
+<a href="#">Video Editor</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+<h2>Welcome To Smart IT</h2>
+<p>Cyber Security, Social Media Services & Tech Tutorials</p>
+</div>
+
+<div class="section">
+
+<h2>🔥 Our Services</h2>
+
+<div class="card">
+<h3>Facebook Ads</h3>
+<p>Professional Facebook Advertising Service</p>
+</div>
+
+<div class="card">
+<h3>Facebook Post Boost</h3>
+<p>Increase your post reach and engagement</p>
+</div>
+
+<div class="card">
+<h3>Meta Subscription</h3>
+<p>Meta Verified Blue Tick Service</p>
+</div>
+
+<div class="card">
+<h3>Real Followers</h3>
+<p>Organic Social Media Followers</p>
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>💻 Tech Tutorials</h2>
+
+<div class="card">
+<p>Cyber Security Guide</p>
+</div>
+
+<div class="card">
+<p>Digital Marketing Tutorials</p>
+</div>
+
+<div class="card">
+<p>Video Editing Tutorials</p>
+</div>
+
+<div class="card">
+<p>Latest Tech News</p>
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>👍 Like & Comment</h2>
+
+<button onclick="like()">👍 Like</button>
+<p id="likecount">0 Likes</p>
+
+<br><br>
+
+<textarea placeholder="Write Comment"></textarea>
+<br><br>
+<button>Post Comment</button>
+
+</div>
+
+<footer>
+
+<p>🕒 Time: <span id="clock"></span></p>
+
+<p>© 2026 Smart IT</p>
+
+</footer>
+
+<script>
+
+let like = 0;
+
+function like(){
+like++;
+document.getElementById("likecount").innerHTML = like + " Likes";
+}
+
+function showTime(){
+let date = new Date();
+document.getElementById("clock").innerHTML =
+date.toLocaleTimeString();
+}
+
+setInterval(showTime,1000);
+
+</script>
+
+</body>
+</html>
